@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joost Negenman</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --border: #30363d;
+      --accent: #58a6ff;
+      --accent2: #3fb950;
+      --text: #c9d1d9;
+      --muted: #8b949e;
+      --heading: #f0f6fc;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6; min-height: 100vh; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header { background: var(--surface); border-bottom: 1px solid var(--border); padding: 2.5rem 1rem; text-align: center; }
+    .avatar { width: 96px; height: 96px; border-radius: 50%; background: linear-gradient(135deg, #1f6feb 0%, #388bfd 100%); display: flex; align-items: center; justify-content: center; font-size: 2.5rem; font-weight: 700; color: #fff; margin: 0 auto 1rem; border: 3px solid var(--border); }
+    header h1 { font-size: 1.8rem; color: var(--heading); }
+    header .title { color: var(--accent); font-size: 1rem; margin-top: .25rem; }
+    header .location { color: var(--muted); font-size: .875rem; margin-top: .25rem; }
+    .badges { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; margin-top: 1rem; }
+    .badge { background: #1f6feb22; border: 1px solid #1f6feb55; color: var(--accent); font-size: .75rem; padding: .2rem .65rem; border-radius: 2rem; }
+    .social-links { display: flex; gap: 1rem; justify-content: center; margin-top: 1.25rem; }
+    .social-links a { display: flex; align-items: center; gap: .4rem; font-size: .875rem; color: var(--muted); border: 1px solid var(--border); border-radius: .5rem; padding: .35rem .75rem; }
+    main { max-width: 900px; margin: 2rem auto; padding: 0 1rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    @media (max-width: 640px) { main { grid-template-columns: 1fr; } }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: .75rem; padding: 1.25rem 1.5rem; }
+    .card.full { grid-column: 1 / -1; }
+    .card h2 { font-size: .875rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin-bottom: 1rem; }
+    .about-text { font-size: .9rem; }
+    .exp-item { margin-bottom: 1.1rem; }
+    .exp-item:last-child { margin-bottom: 0; }
+    .exp-company { font-weight: 600; color: var(--heading); font-size: .95rem; }
+    .exp-role { color: var(--accent); font-size: .875rem; }
+    .exp-period { color: var(--muted); font-size: .8rem; }
+    .edu-item { margin-bottom: .9rem; }
+    .edu-item:last-child { margin-bottom: 0; }
+    .edu-school { font-weight: 600; color: var(--heading); font-size: .9rem; }
+    .edu-degree { color: var(--text); font-size: .85rem; }
+    .edu-year { color: var(--muted); font-size: .8rem; }
+    .edu-item + .edu-item { border-top: 1px solid var(--border); padding-top: .9rem; }
+    .cert-name { color: var(--heading); font-size: .9rem; font-weight: 600; }
+    .cert-issuer { color: var(--muted); font-size: .8rem; }
+    .skills { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .skill { background: rgba(63,185,80,.1); border: 1px solid rgba(63,185,80,.3); color: var(--accent2); font-size: .8rem; padding: .2rem .65rem; border-radius: 2rem; }
+    footer { text-align: center; color: var(--muted); font-size: .8rem; padding: 2rem 1rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="avatar">JN</div>
+    <h1>Joost Negenman</h1>
+    <p class="title">Privacy &amp; AI Governance Officer · NPO</p>
+    <p class="location">The Randstad, Netherlands</p>
+    <div class="badges">
+      <span class="badge">CIPM Certified</span>
+      <span class="badge">AI Governance</span>
+      <span class="badge">GDPR</span>
+      <span class="badge">Ad-Tech &amp; Privacy</span>
+      <span class="badge">Broadcast Media</span>
+    </div>
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/joostnegenman/">LinkedIn</a>
+      <a href="https://github.com/joostnegenman">GitHub</a>
+    </div>
+  </header>
+  <main>
+    <!-- About -->
+    <div class="card full">
+      <h2>About</h2>
+      <p class="about-text">Privacy and AI Governance Officer at NPO (Dutch Public Broadcast) with extensive experience in online and broadcast media. Specialised in privacy issues around ad-tech, e-marketing, social media, artificial intelligence and interactive applications. CIPM certified, former Chairman of the EBU Data Protection Officers Group (2019–2021), and currently focused on developing an AI Governance model that safeguards audience rights and supports all internal stakeholders.</p>
+    </div>
+    <!-- Experience -->
+    <div class="card">
+      <h2>Experience</h2>
+      <div class="exp-item">
+        <div class="exp-company">NPO · Dutch Public Broadcast</div>
+        <div class="exp-role">Privacy Officer / AI Governance</div>
+        <div class="exp-period">May 2017 – Present</div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-company">NPO</div>
+        <div class="exp-role">Senior Policy Advisor R&amp;D</div>
+        <div class="exp-period">Jan 2012 – Apr 2017</div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-company">European Broadcasting Union</div>
+        <div class="exp-role">Chairman – DPO Group</div>
+        <div class="exp-period">Dec 2019 – Dec 2021</div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-company">NHTV Breda University</div>
+        <div class="exp-role">Guest Lecturer</div>
+        <div class="exp-period">Sep 2016 – Jan 2018</div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-company">BNN</div>
+        <div class="exp-role">Projectleader Innovation / Deputy Head</div>
+        <div class="exp-period">Apr 2006 – Jan 2012</div>
+      </div>
+    </div>
+    <!-- Education & Certifications -->
+    <div class="card">
+      <h2>Education &amp; Certifications</h2>
+      <div class="edu-item">
+        <div class="edu-school">NHTV Breda University</div>
+        <div class="edu-degree">M.A. Media Innovation</div>
+        <div class="edu-year">2014 – 2016</div>
+      </div>
+      <div class="edu-item">
+        <div class="edu-school">Design Academy Eindhoven</div>
+        <div class="edu-degree">Design</div>
+        <div class="edu-year">1995 – 1999</div>
+      </div>
+      <div class="edu-item">
+        <div class="cert-name">Big Data | AI &amp; Law (TILT)</div>
+        <div class="cert-issuer">Tilburg University · Nov 2023</div>
+      </div>
+      <div class="edu-item">
+        <div class="cert-name">Certified Information Privacy Manager (CIPM)</div>
+        <div class="cert-issuer">IAPP · Jun 2018</div>
+      </div>
+    </div>
+    <!-- Skills & Expertise -->
+    <div class="card full">
+      <h2>Skills &amp; Expertise</h2>
+      <div class="skills">
+        <span class="skill">Privacy &amp; AI Governance</span>
+        <span class="skill">GDPR / AVG</span>
+        <span class="skill">Information Security</span>
+        <span class="skill">AI Compliance</span>
+        <span class="skill">Data Ethics</span>
+        <span class="skill">Ad-Tech</span>
+        <span class="skill">Broadcast Media</span>
+        <span class="skill">OTT / Streaming</span>
+        <span class="skill">HbbTV</span>
+        <span class="skill">Policy Advisory</span>
+        <span class="skill">E-marketing</span>
+        <span class="skill">R&amp;D Management</span>
+        <span class="skill">Project Management</span>
+        <span class="skill">English</span>
+        <span class="skill">German</span>
+        <span class="skill">Dutch</span>
+      </div>
+    </div>
+  </main>
+  <footer>
+    &copy; 2026 Joost Negenman &middot; <a href="https://www.linkedin.com/in/joostnegenman/">LinkedIn</a>
+  </footer>
+</body>
+</html>
